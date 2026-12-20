@@ -2,9 +2,9 @@
   "announcements": [],
   "blocked": [],
   "exe": {
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.1.4.exe",
-    "sha256": "c320960805336944cf15899a729af6b4bafba80b1a18433d03bc9c801f7bfe8c",
-    "size": 6026752
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.1.5.exe",
+    "sha256": "a8f6d396376fe3823c87e1e871f136095b3c49a4f8b24b3c0d420537a6883341",
+    "size": 6024192
   },
   "items": {
     "sha256": "c156a478c755a8b263d2b689f3bc81bf362c73e2d45efaa5c1d5bc36d889ae23",
@@ -16,6 +16,6 @@
     "size": 48252,
     "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/keys.txt"
   },
-  "notes": "Admin: package inspector removed.",
-  "version": "1.1.4"
+  "notes": "Updates install on their own at launch; announcements arrive within 2 minutes; Admin reorganised.",
+  "version": "1.1.5"
 }
