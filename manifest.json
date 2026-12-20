@@ -9,9 +9,9 @@
   ],
   "blocked": [],
   "exe": {
-    "sha256": "50f531b64ca3ff28790e2e94366825a737157f7bcd9b0b22abc6d7ca849f4931",
-    "size": 6001152,
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff.exe"
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff.exe",
+    "sha256": "2be1f7aeefc9ee294bb3c6ee75c45f70a7b49fe10c54dba05a4ae476259b5e20",
+    "size": 6028800
   },
   "items": {
     "sha256": "c156a478c755a8b263d2b689f3bc81bf362c73e2d45efaa5c1d5bc36d889ae23",
@@ -23,6 +23,6 @@
     "size": 48252,
     "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/keys.txt"
   },
-  "notes": "Online updates, announcements and remote item blocks.",
-  "version": "1.1.0"
+  "notes": "Copy item ID (right-click), one-click publishing for admins, no more dice button or click-to-skip.",
+  "version": "1.1.2"
 }
