@@ -2,9 +2,9 @@
   "announcements": [],
   "blocked": [],
   "exe": {
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.1.9.exe",
-    "sha256": "ae3b659584fccb86e0ba61a360fd3171027ae42691c52f5e22e17178d1e68269",
-    "size": 6032384
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.2.0.exe",
+    "sha256": "f228996ca0d17eab99377cbdd50b3efb1d858444d382ce1ce1d31c6567ba0652",
+    "size": 6072320
   },
   "items": {
     "sha256": "c156a478c755a8b263d2b689f3bc81bf362c73e2d45efaa5c1d5bc36d889ae23",
@@ -16,6 +16,6 @@
     "size": 48252,
     "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/keys.txt"
   },
-  "notes": "Test of the Download screen.",
-  "version": "1.1.9"
+  "notes": "Swap journal, crash detection, maintenance mode, scheduled announcements.",
+  "version": "1.2.0"
 }
