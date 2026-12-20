@@ -2,20 +2,20 @@
   "announcements": [],
   "blocked": [],
   "exe": {
-    "sha256": "f228996ca0d17eab99377cbdd50b3efb1d858444d382ce1ce1d31c6567ba0652",
-    "size": 6072320,
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.2.0.exe"
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.2.1.exe",
+    "sha256": "1bd02a88a672e4b8fce0d05567f164745a65d5b4aa2d0ecfb23f3194b070123a",
+    "size": 6168064
   },
   "items": {
-    "sha256": "c156a478c755a8b263d2b689f3bc81bf362c73e2d45efaa5c1d5bc36d889ae23",
-    "size": 1896344,
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/items.json"
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/items-84a612c1.json",
+    "sha256": "84a612c1f26593f023b7a06439b202fdb6ced6f4382621c168c398cb139bf797",
+    "size": 1988950
   },
   "keys": {
     "sha256": "a0ad7a20a307e3766a56f2e2e1dfa2efb82a281c4f08444a6fdeeeb95cf6f7ce",
     "size": 48252,
     "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/keys.txt"
   },
-  "notes": "Swap journal, crash detection, maintenance mode, scheduled announcements.",
-  "version": "1.2.0"
+  "notes": "437 new items (Dev Boost...), faster and more reliable update checks.",
+  "version": "1.2.1"
 }
