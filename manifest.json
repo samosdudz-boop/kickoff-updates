@@ -16,10 +16,6 @@
     "size": 48252,
     "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/keys.txt"
   },
-  "maintenance": {
-    "message": "",
-    "on": true
-  },
   "notes": "Maintenance now shows a full screen; two bogus items removed.",
   "version": "1.2.2"
 }
