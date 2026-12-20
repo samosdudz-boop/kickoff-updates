@@ -1,6 +1,11 @@
 {
   "announcements": [],
-  "blocked": [],
+  "blocked": [
+    {
+      "id": 32,
+      "reason": ""
+    }
+  ],
   "exe": {
     "sha256": "a8f6d396376fe3823c87e1e871f136095b3c49a4f8b24b3c0d420537a6883341",
     "size": 6024192,
