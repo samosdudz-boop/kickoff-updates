@@ -3,7 +3,7 @@
 Fichiers publics lus par Kickoff pour se mettre à jour. Pas de code source ici.
 
 - `manifest.json`: version, notes, annonces, items bloqués, et pour chaque fichier son URL, son SHA-256 et sa taille. Kickoff le lit à chaque lancement.
-- `Kickoff.exe`: la dernière version. Kickoff la télécharge, vérifie l'empreinte, se remplace et redémarre.
+- `Kickoff-<version>.exe`: la dernière version, un nom par version pour que le cache de GitHub ne serve jamais un ancien exe. Kickoff la télécharge, vérifie l'empreinte, se remplace et redémarre.
 - `items.json`, `keys.txt`: base d'items et clés, rechargées à chaud.
 
 ## Publier une annonce ou bloquer un item
