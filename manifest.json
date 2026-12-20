@@ -2,8 +2,8 @@
   "announcements": [],
   "blocked": [],
   "exe": {
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.1.8.exe",
-    "sha256": "56387af2e3b9e3f6d98f403e301e420fa65fc953772ba3adafe4f04ef738cb9c",
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.1.9.exe",
+    "sha256": "ae3b659584fccb86e0ba61a360fd3171027ae42691c52f5e22e17178d1e68269",
     "size": 6032384
   },
   "items": {
@@ -16,6 +16,6 @@
     "size": 48252,
     "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/keys.txt"
   },
-  "notes": "New versions now show a Download screen.",
-  "version": "1.1.8"
+  "notes": "Test of the Download screen.",
+  "version": "1.1.9"
 }
