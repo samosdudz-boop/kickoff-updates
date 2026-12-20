@@ -1,12 +1,5 @@
 {
-  "announcements": [
-    {
-      "date": "20/12/2026",
-      "id": "n1797781428",
-      "text": "aa",
-      "title": "aa"
-    }
-  ],
+  "announcements": [],
   "blocked": [],
   "exe": {
     "sha256": "a8f6d396376fe3823c87e1e871f136095b3c49a4f8b24b3c0d420537a6883341",
