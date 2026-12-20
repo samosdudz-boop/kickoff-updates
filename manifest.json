@@ -2,20 +2,20 @@
   "announcements": [],
   "blocked": [],
   "exe": {
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.2.1.exe",
-    "sha256": "1bd02a88a672e4b8fce0d05567f164745a65d5b4aa2d0ecfb23f3194b070123a",
-    "size": 6168064
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.2.2.exe",
+    "sha256": "231a116e7c9898e9ecd8f61c76a151f8fa25a444b1a7353f14237d3779123d68",
+    "size": 6170112
   },
   "items": {
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/items-84a612c1.json",
-    "sha256": "84a612c1f26593f023b7a06439b202fdb6ced6f4382621c168c398cb139bf797",
-    "size": 1988950
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/items-47daeacb.json",
+    "sha256": "47daeacbb7e63c47bf1db2ca772ee343abf7e837a5bbc0689ed1d8f9cf2ed6b0",
+    "size": 1988523
   },
   "keys": {
     "sha256": "a0ad7a20a307e3766a56f2e2e1dfa2efb82a281c4f08444a6fdeeeb95cf6f7ce",
     "size": 48252,
     "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/keys.txt"
   },
-  "notes": "437 new items (Dev Boost...), faster and more reliable update checks.",
-  "version": "1.2.1"
+  "notes": "Maintenance now shows a full screen; two bogus items removed.",
+  "version": "1.2.2"
 }
