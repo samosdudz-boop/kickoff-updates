@@ -2,19 +2,23 @@
   "announcements": [],
   "blocked": [],
   "exe": {
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.2.2.exe",
     "sha256": "231a116e7c9898e9ecd8f61c76a151f8fa25a444b1a7353f14237d3779123d68",
-    "size": 6170112
+    "size": 6170112,
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.2.2.exe"
   },
   "items": {
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/items-47daeacb.json",
     "sha256": "47daeacbb7e63c47bf1db2ca772ee343abf7e837a5bbc0689ed1d8f9cf2ed6b0",
-    "size": 1988523
+    "size": 1988523,
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/items-47daeacb.json"
   },
   "keys": {
     "sha256": "a0ad7a20a307e3766a56f2e2e1dfa2efb82a281c4f08444a6fdeeeb95cf6f7ce",
     "size": 48252,
     "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/keys.txt"
+  },
+  "maintenance": {
+    "message": "",
+    "on": true
   },
   "notes": "Maintenance now shows a full screen; two bogus items removed.",
   "version": "1.2.2"
