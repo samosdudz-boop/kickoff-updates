@@ -2,9 +2,9 @@
   "announcements": [],
   "blocked": [],
   "exe": {
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.1.7.exe",
-    "sha256": "f288290cf21ce6e3d170aa8f0378f8b618d2c46ebfeae8fddd9ea46c4c8d0f4b",
-    "size": 6027776
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.1.8.exe",
+    "sha256": "56387af2e3b9e3f6d98f403e301e420fa65fc953772ba3adafe4f04ef738cb9c",
+    "size": 6032384
   },
   "items": {
     "sha256": "c156a478c755a8b263d2b689f3bc81bf362c73e2d45efaa5c1d5bc36d889ae23",
@@ -16,6 +16,6 @@
     "size": 48252,
     "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/keys.txt"
   },
-  "notes": "Admin lists redesigned; admins see their own announcements. Test of automatic install.",
-  "version": "1.1.7"
+  "notes": "New versions now show a Download screen.",
+  "version": "1.1.8"
 }
