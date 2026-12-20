@@ -7,12 +7,7 @@
       "title": "NEW ITEMS"
     }
   ],
-  "blocked": [
-    {
-      "id": 63,
-      "reason": "a"
-    }
-  ],
+  "blocked": [],
   "exe": {
     "sha256": "50f531b64ca3ff28790e2e94366825a737157f7bcd9b0b22abc6d7ca849f4931",
     "size": 6001152,
