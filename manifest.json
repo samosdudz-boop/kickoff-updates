@@ -2,9 +2,9 @@
   "announcements": [],
   "blocked": [],
   "exe": {
-    "sha256": "c6352e5b8caab30e99b57b9f92cbe71e6adc96a6cc286de9d2421e2f10b7c9bb",
-    "size": 6170624,
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.2.3.exe"
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.2.4.exe",
+    "sha256": "d44fa4d2f39fd2284d9800ea3c88162906b38c67166d6280fe5921d7969b1ce3",
+    "size": 6171136
   },
   "items": {
     "sha256": "47daeacbb7e63c47bf1db2ca772ee343abf7e837a5bbc0689ed1d8f9cf2ed6b0",
@@ -20,6 +20,6 @@
     "message": "",
     "on": true
   },
-  "notes": "Admins can preview the maintenance screen.",
-  "version": "1.2.3"
+  "notes": "Full file properties (publisher, version, copyright) for antivirus reputation.",
+  "version": "1.2.4"
 }
