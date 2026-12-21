@@ -2,9 +2,9 @@
   "announcements": [],
   "blocked": [],
   "exe": {
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.2.4.exe",
     "sha256": "d44fa4d2f39fd2284d9800ea3c88162906b38c67166d6280fe5921d7969b1ce3",
-    "size": 6171136
+    "size": 6171136,
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.2.4.exe"
   },
   "items": {
     "sha256": "47daeacbb7e63c47bf1db2ca772ee343abf7e837a5bbc0689ed1d8f9cf2ed6b0",
@@ -15,10 +15,6 @@
     "sha256": "a0ad7a20a307e3766a56f2e2e1dfa2efb82a281c4f08444a6fdeeeb95cf6f7ce",
     "size": 48252,
     "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/keys.txt"
-  },
-  "maintenance": {
-    "message": "",
-    "on": true
   },
   "notes": "Full file properties (publisher, version, copyright) for antivirus reputation.",
   "version": "1.2.4"
