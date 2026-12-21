@@ -2,9 +2,9 @@
   "announcements": [],
   "blocked": [],
   "exe": {
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.2.3.exe",
     "sha256": "c6352e5b8caab30e99b57b9f92cbe71e6adc96a6cc286de9d2421e2f10b7c9bb",
-    "size": 6170624
+    "size": 6170624,
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.2.3.exe"
   },
   "items": {
     "sha256": "47daeacbb7e63c47bf1db2ca772ee343abf7e837a5bbc0689ed1d8f9cf2ed6b0",
@@ -15,6 +15,10 @@
     "sha256": "a0ad7a20a307e3766a56f2e2e1dfa2efb82a281c4f08444a6fdeeeb95cf6f7ce",
     "size": 48252,
     "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/keys.txt"
+  },
+  "maintenance": {
+    "message": "",
+    "on": true
   },
   "notes": "Admins can preview the maintenance screen.",
   "version": "1.2.3"
