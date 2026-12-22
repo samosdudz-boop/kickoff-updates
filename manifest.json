@@ -2,9 +2,9 @@
   "announcements": [],
   "blocked": [],
   "exe": {
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.3.4.exe",
-    "sha256": "9b244fef2d0528c11599e9a54a96d313b94aba3f346eca4306d32c9f11c938c7",
-    "size": 6317056
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.3.5.exe",
+    "sha256": "18714f61fc73fc9f171a4c45dee77fddd31a58438b89e912704291992f294b44",
+    "size": 6318592
   },
   "items": {
     "sha256": "47daeacbb7e63c47bf1db2ca772ee343abf7e837a5bbc0689ed1d8f9cf2ed6b0",
@@ -16,6 +16,6 @@
     "sha256": "95fd8599fdd6d8d008ac631e0d30284c9b87bc612a11ebd2bfed4a1adeb6281c",
     "size": 85635
   },
-  "notes": "Car swaps keep your own engine sound (another try at the endless loading). Admin: Copy game log.",
-  "version": "1.3.4"
+  "notes": "Your version is now shown at the top. Updates are always checked at launch.",
+  "version": "1.3.5"
 }
