@@ -2,9 +2,9 @@
   "announcements": [],
   "blocked": [],
   "exe": {
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.3.1.exe",
-    "sha256": "fa5cc9c1fb2e13ea6cd93a8bfb4b14feccb62256f17dc5660d244b9e70b30ab1",
-    "size": 6222336
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.3.2.exe",
+    "sha256": "a44d79b4d0ff8fec83d39f15d1bdd8f7bbfef44a83374c059400567f6918a8f3",
+    "size": 6268416
   },
   "items": {
     "sha256": "47daeacbb7e63c47bf1db2ca772ee343abf7e837a5bbc0689ed1d8f9cf2ed6b0",
@@ -16,6 +16,6 @@
     "size": 48252,
     "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/keys.txt"
   },
-  "notes": "3D preview and colours now live in a page on the right.",
-  "version": "1.3.1"
+  "notes": "Fixes invisible trails, explosions, boosts, decals... Broken swaps are repaired at launch.",
+  "version": "1.3.2"
 }
