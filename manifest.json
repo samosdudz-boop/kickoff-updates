@@ -12,9 +12,9 @@
     "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/items-47daeacb.json"
   },
   "keys": {
-    "sha256": "a0ad7a20a307e3766a56f2e2e1dfa2efb82a281c4f08444a6fdeeeb95cf6f7ce",
-    "size": 48252,
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/keys.txt"
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/keys-95fd8599.txt",
+    "sha256": "95fd8599fdd6d8d008ac631e0d30284c9b87bc612a11ebd2bfed4a1adeb6281c",
+    "size": 85635
   },
   "notes": "Fixes invisible trails, explosions, boosts, decals... Broken swaps are repaired at launch.",
   "version": "1.3.2"
