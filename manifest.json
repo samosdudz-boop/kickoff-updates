@@ -2,9 +2,9 @@
   "announcements": [],
   "blocked": [],
   "exe": {
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.3.9.exe",
-    "sha256": "fd253941bb7238035bbd62d4910c76d9d43855e7546f43dd10d205046c07da56",
-    "size": 6371328
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.4.0.exe",
+    "sha256": "5fcbbdf791eb1948d1ef0cb8638eb7971c80e97b6d4fda17ef99245804ee561f",
+    "size": 6379008
   },
   "items": {
     "sha256": "47daeacbb7e63c47bf1db2ca772ee343abf7e837a5bbc0689ed1d8f9cf2ed6b0",
@@ -16,6 +16,6 @@
     "sha256": "95fd8599fdd6d8d008ac631e0d30284c9b87bc612a11ebd2bfed4a1adeb6281c",
     "size": 85635
   },
-  "notes": "Fixes textures that some swapped items could never load (Lightning McQueen and others). Existing swaps are repaired automatically.",
-  "version": "1.3.9"
+  "notes": "Trails and other items that share one file (season rank trails and more) are now written differently so the game can find them. Existing swaps are repaired automatically.",
+  "version": "1.4.0"
 }
