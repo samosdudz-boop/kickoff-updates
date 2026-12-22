@@ -2,9 +2,9 @@
   "announcements": [],
   "blocked": [],
   "exe": {
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.3.7.exe",
-    "sha256": "9f7eff7a417add6827b45da2a5dcbbcc802f7114a2299547e91453deef1fffdc",
-    "size": 6354944
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.3.8.exe",
+    "sha256": "0911a2b0d84c09e168b4d5b23d6afb821d11e0d150ff78d98f3e1120357588c8",
+    "size": 6356480
   },
   "items": {
     "sha256": "47daeacbb7e63c47bf1db2ca772ee343abf7e837a5bbc0689ed1d8f9cf2ed6b0",
@@ -16,6 +16,6 @@
     "sha256": "95fd8599fdd6d8d008ac631e0d30284c9b87bc612a11ebd2bfed4a1adeb6281c",
     "size": 85635
   },
-  "notes": "Stuck loads are now recorded while the game runs, so the report is never empty.",
-  "version": "1.3.7"
+  "notes": "The load report now finds the stuck match or training, even in older game logs.",
+  "version": "1.3.8"
 }
