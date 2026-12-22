@@ -1,21 +1,21 @@
 {
-  "announcements": [],
-  "blocked": [],
-  "exe": {
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.5.0.exe",
-    "sha256": "9fb0cdf739066049efb2e70ea244bb40ed6587c53d3764602310b9d69a0696d0",
-    "size": 6674944
-  },
-  "items": {
-    "sha256": "47daeacbb7e63c47bf1db2ca772ee343abf7e837a5bbc0689ed1d8f9cf2ed6b0",
-    "size": 1988523,
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/items-47daeacb.json"
-  },
-  "keys": {
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/keys-95fd8599.txt",
-    "sha256": "95fd8599fdd6d8d008ac631e0d30284c9b87bc612a11ebd2bfed4a1adeb6281c",
-    "size": 85635
-  },
-  "notes": "Live previews: boosts, trails, goal explosions, wheels, toppers and antennas now play in a real scene before you swap, in the colour you pick.",
-  "version": "1.5.0"
+ "announcements": [],
+ "blocked": [],
+ "exe": {
+  "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.6.0.exe",
+  "sha256": "7d41fab0c999b503a279e950d05da21d2984039d1764804b95455438c1bf3e2e",
+  "size": 6858752
+ },
+ "items": {
+  "sha256": "47daeacbb7e63c47bf1db2ca772ee343abf7e837a5bbc0689ed1d8f9cf2ed6b0",
+  "size": 1988523,
+  "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/items-47daeacb.json"
+ },
+ "keys": {
+  "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/keys-95fd8599.txt",
+  "sha256": "95fd8599fdd6d8d008ac631e0d30284c9b87bc612a11ebd2bfed4a1adeb6281c",
+  "size": 85635
+ },
+ "notes": "The live preview is now drawn by your graphics card: sharp picture, stadium with crowd and lights, real grass, shadows, reflections and motion blur.",
+ "version": "1.6.0"
 }
