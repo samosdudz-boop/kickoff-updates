@@ -2,9 +2,9 @@
   "announcements": [],
   "blocked": [],
   "exe": {
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.4.0.exe",
-    "sha256": "5fcbbdf791eb1948d1ef0cb8638eb7971c80e97b6d4fda17ef99245804ee561f",
-    "size": 6379008
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.4.1.exe",
+    "sha256": "86759eb225eb8bb652bc29065f6083ca67acdd23c41b26adde8e559e75e5a83e",
+    "size": 6397952
   },
   "items": {
     "sha256": "47daeacbb7e63c47bf1db2ca772ee343abf7e837a5bbc0689ed1d8f9cf2ed6b0",
@@ -16,6 +16,6 @@
     "sha256": "95fd8599fdd6d8d008ac631e0d30284c9b87bc612a11ebd2bfed4a1adeb6281c",
     "size": 85635
   },
-  "notes": "Trails and other items that share one file (season rank trails and more) are now written differently so the game can find them. Existing swaps are repaired automatically.",
-  "version": "1.4.0"
+  "notes": "Missing or broken item pictures are fixed: Kickoff takes them from the game or draws them from the item itself. The self-test now fully swaps every item to check it.",
+  "version": "1.4.1"
 }
