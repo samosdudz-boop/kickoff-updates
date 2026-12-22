@@ -2,9 +2,9 @@
   "announcements": [],
   "blocked": [],
   "exe": {
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.4.3.exe",
-    "sha256": "bd9950c8f08348979edabb9591a5f525e238ff269fefcfa0e4309204eb69b4be",
-    "size": 6397952
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.5.0.exe",
+    "sha256": "9fb0cdf739066049efb2e70ea244bb40ed6587c53d3764602310b9d69a0696d0",
+    "size": 6674944
   },
   "items": {
     "sha256": "47daeacbb7e63c47bf1db2ca772ee343abf7e837a5bbc0689ed1d8f9cf2ed6b0",
@@ -16,6 +16,6 @@
     "sha256": "95fd8599fdd6d8d008ac631e0d30284c9b87bc612a11ebd2bfed4a1adeb6281c",
     "size": 85635
   },
-  "notes": "The 3D and colour page now closes when you go back to your item, and opens again on the wanted item.",
-  "version": "1.4.3"
+  "notes": "Live previews: boosts, trails, goal explosions, wheels, toppers and antennas now play in a real scene before you swap, in the colour you pick.",
+  "version": "1.5.0"
 }
