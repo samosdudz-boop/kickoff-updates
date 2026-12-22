@@ -2,9 +2,9 @@
   "announcements": [],
   "blocked": [],
   "exe": {
-    "sha256": "d44fa4d2f39fd2284d9800ea3c88162906b38c67166d6280fe5921d7969b1ce3",
-    "size": 6171136,
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.2.4.exe"
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-1.3.0.exe",
+    "sha256": "4a1e25048c4b05b8f530c2f768e620b62286199ef18efcc342f73fd7f3e88d6a",
+    "size": 6228992
   },
   "items": {
     "sha256": "47daeacbb7e63c47bf1db2ca772ee343abf7e837a5bbc0689ed1d8f9cf2ed6b0",
@@ -16,6 +16,6 @@
     "size": 48252,
     "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/keys.txt"
   },
-  "notes": "Full file properties (publisher, version, copyright) for antivirus reputation.",
-  "version": "1.2.4"
+  "notes": "3D item view and colour picker (experimental in game).",
+  "version": "1.3.0"
 }
