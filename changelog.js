@@ -1,5 +1,10 @@
 // Newest first. A version published in the app but not listed here is added on top from its own notes.
 window.CHANGELOG = [
+  { v: '2.6.0', d: '2026-12-23', img: 'create', en: 'Make your own boost', fr: 'Crée ton propre boost', li: [
+    ['New Create page: start from any boost, trail, explosion, wheels or decal and make it yours.', "Nouvelle page Create : pars de n'importe quel boost, traînée, explosion, roues ou decal et fais le tien."],
+    ['One colour, two colours or a rainbow. Bigger, longer, denser or faster particles.', 'Une couleur, deux couleurs ou un arc-en-ciel. Des particules plus grosses, plus longues, plus nombreuses ou plus rapides.'],
+    ['Put your own pictures in the particles, and share your creation with a file.', 'Mets tes propres images dans les particules, et partage ta création avec un fichier.'],
+    ['Goal sounds: your own sound when you score, save or win.', "Sons de but : ton propre son quand tu marques, arrêtes ou gagnes."]] },
   { v: '2.5.2', from: '2.5.0', d: '2026-12-23', en: 'A Tools page', fr: 'Une page Tools', li: [
     ['A new Tools page for extras. The first one, a fake lag for streams and clips, is locked and coming soon.', 'Une nouvelle page Tools pour les extras. Le premier, un faux lag pour les streams et les clips, est verrouillé et arrive bientôt.']] },
   { v: '2.4.1', d: '2026-12-23', en: 'Presets fixed', fr: 'Presets réparés', li: [
