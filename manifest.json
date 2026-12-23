@@ -2,9 +2,9 @@
   "announcements": [],
   "blocked": [],
   "exe": {
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-2.5.1.exe",
-    "sha256": "db96aa4d165b587a435c218775288e54341298fd94201bb6cbd9b953329775d6",
-    "size": 6768640
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-2.5.2.exe",
+    "sha256": "85c2c961b26f1c35f7cad68bca92d99e57b32942cab406132f66f16d38a90416",
+    "size": 6763008
   },
   "items": {
     "sha256": "47daeacbb7e63c47bf1db2ca772ee343abf7e837a5bbc0689ed1d8f9cf2ed6b0",
@@ -16,6 +16,6 @@
     "size": 85635,
     "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/keys-95fd8599.txt"
   },
-  "notes": "New Tools page with the fake lag: choose any key, start it with a button, and see at once if the key and the game window are fine. It now works with the overlay off too.",
-  "version": "2.5.1"
+  "notes": "The fake lag in Tools is locked for now. It will open in a later update.",
+  "version": "2.5.2"
 }
