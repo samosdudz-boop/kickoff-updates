@@ -2,9 +2,9 @@
   "announcements": [],
   "blocked": [],
   "exe": {
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-2.5.2.exe",
-    "sha256": "85c2c961b26f1c35f7cad68bca92d99e57b32942cab406132f66f16d38a90416",
-    "size": 6763008
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-2.6.0.exe",
+    "sha256": "363f4142e91155bd214153697086c56c7da5692a86a0875cf3dfc0de61e18837",
+    "size": 7110656
   },
   "items": {
     "sha256": "47daeacbb7e63c47bf1db2ca772ee343abf7e837a5bbc0689ed1d8f9cf2ed6b0",
@@ -16,6 +16,6 @@
     "size": 85635,
     "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/keys-95fd8599.txt"
   },
-  "notes": "The fake lag in Tools is locked for now. It will open in a later update.",
-  "version": "2.5.2"
+  "notes": "Make your own boost, trail, explosion or wheels: colours, particles and your own pictures, then share them with a file. New goal sounds: your own sound when you score, save or win.",
+  "version": "2.6.0"
 }
