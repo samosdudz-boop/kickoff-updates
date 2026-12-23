@@ -16,10 +16,6 @@
     "size": 85635,
     "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/keys-95fd8599.txt"
   },
-  "maintenance": {
-    "message": "Back in a few minutes.",
-    "on": true
-  },
   "notes": "Presets: the share and delete buttons are back in their place on every card, so each one acts on the right preset.",
   "version": "2.4.1"
 }
