@@ -2,9 +2,9 @@
   "announcements": [],
   "blocked": [],
   "exe": {
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-2.4.1.exe",
     "sha256": "d76167fed7ebe351d3a049557dc4562269142997a08955185f013d7df2dc42e8",
-    "size": 6749696
+    "size": 6749696,
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-2.4.1.exe"
   },
   "items": {
     "sha256": "47daeacbb7e63c47bf1db2ca772ee343abf7e837a5bbc0689ed1d8f9cf2ed6b0",
@@ -12,9 +12,13 @@
     "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/items-47daeacb.json"
   },
   "keys": {
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/keys-95fd8599.txt",
     "sha256": "95fd8599fdd6d8d008ac631e0d30284c9b87bc612a11ebd2bfed4a1adeb6281c",
-    "size": 85635
+    "size": 85635,
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/keys-95fd8599.txt"
+  },
+  "maintenance": {
+    "message": "Back in a few minutes.",
+    "on": true
   },
   "notes": "Presets: the share and delete buttons are back in their place on every card, so each one acts on the right preset.",
   "version": "2.4.1"
