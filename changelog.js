@@ -1,7 +1,8 @@
 // Newest first. A version published in the app but not listed here is added on top from its own notes.
 window.CHANGELOG = [
-  { v: '2.5.0', d: '2026-12-23', en: 'Fake lag', fr: 'Faux lag', li: [
-    ['Press F8 in game and your overlay shows a pretend 999 ping, for your stream or your clips.', 'Appuie sur F8 en jeu et ton overlay affiche un faux ping de 999, pour ton stream ou tes clips.'],
+  { v: '2.5.1', from: '2.5.0', d: '2026-12-23', en: 'Tools and fake lag', fr: 'Tools et faux lag', li: [
+    ['A new Tools page. Its fake lag shows a pretend 999 ping in your overlay, for your stream or your clips.', 'Une nouvelle page Tools. Son faux lag affiche un ping de 999 dans ton overlay, pour ton stream ou tes clips.'],
+    ['Choose any key, or start it with a button. The page tells you if the key and the game window are fine.', "Choisis la touche que tu veux, ou lance-le avec un bouton. La page te dit si la touche et la fenêtre du jeu sont bonnes."],
     ['Only your screen shows it. Your connection and the match are not touched.', "Seul ton écran l'affiche. Ta connexion et le match ne changent pas."]] },
   { v: '2.4.1', d: '2026-12-23', en: 'Presets fixed', fr: 'Presets réparés', li: [
     ['The share and delete buttons are back in place on every card, so each one acts on the right preset.', 'Les boutons partager et supprimer sont de nouveau à leur place sur chaque carte, donc chacun agit sur le bon preset.']] },
