@@ -2,8 +2,8 @@
   "announcements": [],
   "blocked": [],
   "exe": {
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-2.4.0.exe",
-    "sha256": "b10186dc5999acea4087865b9aa34154a48f2235273b44a09b65d2a8bea8f2a9",
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-2.4.1.exe",
+    "sha256": "d76167fed7ebe351d3a049557dc4562269142997a08955185f013d7df2dc42e8",
     "size": 6749696
   },
   "items": {
@@ -16,6 +16,6 @@
     "sha256": "95fd8599fdd6d8d008ac631e0d30284c9b87bc612a11ebd2bfed4a1adeb6281c",
     "size": 85635
   },
-  "notes": "New Garage: prepare the whole car on one screen, one button applies everything. Click a match to see both teams, ranks, stats and goals. In-game overlay you can move, resize and fade with the mouse. Stream mode: your rank in OBS with a simple link. Home with item pictures and your recent swaps.",
-  "version": "2.4.0"
+  "notes": "Presets: the share and delete buttons are back in their place on every card, so each one acts on the right preset.",
+  "version": "2.4.1"
 }
