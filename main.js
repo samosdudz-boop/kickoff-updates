@@ -3,8 +3,7 @@
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const lerp = (a, b, k) => a + (b - a) * k, clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), ease = x => x < .5 ? 4 * x ** 3 : 1 - (-2 * x + 2) ** 3 / 2;
 
-  // headings: each word rises out of its own line
-  for (const h of $$('h1,h2')) { h.setAttribute('aria-label', h.textContent); h.innerHTML = h.textContent.trim().split(/\s+/).map((w, i) => `<span class="sp" aria-hidden="true" style="--i:${i}"><i>${w}</i></span>`).join(' '); }
+  // headings are split into words by common.js; each one rises out of its own line
   for (const c of $$('.chap>div')) [...c.children].slice(1).forEach((e, i) => { e.classList.add('rise'); e.style.setProperty('--d', .22 + i * .1 + 's'); });
   for (const e of $$('.player,#parts,.wall p,.rail,.faq details,.get p,.get .row,.get img')) e.classList.add('rise');
   const seen = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); if (!e.target.closest('.chap')) seen.unobserve(e.target); } else if (e.target.matches('.chap>div')) e.target.classList.remove('in'); }), { threshold: .12 });
@@ -47,15 +46,15 @@
   const order = ['swap', 'garage', 'overlay', 'match', 'history'];
 
   // ── categories: jump straight to a page of the app ──
-  const dock = $('#dock'), pill = $('i', dock), cats = $$('a', dock), spots = cats.map(a => $(a.hash)); let dockOn = -2;
+  const dock = $('#dock'), pill = $('i', dock), cats = $$('a[href^="#"]', dock), spots = cats.map(a => $(a.hash)); let dockOn = -2;
   const jump = el => {
     let y = el.getBoundingClientRect().top + scrollY - 64;
     if (el.matches('.chap')) { const r = el.firstElementChild.getBoundingClientRect(); y = scrollY + (innerWidth <= 860 ? r.bottom - innerHeight * .9 : (r.top + r.bottom) / 2 - innerHeight * .5) + 2; }
     scrollTo({ top: y, behavior: calm ? 'auto' : 'smooth' });
   };
-  $$('#dock a, #nav nav a').forEach(a => a.addEventListener('click', e => { if (e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); jump($(a.hash)); }));
+  $$('#dock a[href^="#"], #nav nav a[href^="#"]').forEach(a => a.addEventListener('click', e => { if (e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); jump($(a.hash)); }));
   const mark = i => { if (i === dockOn) return; dockOn = i; cats.forEach((a, j) => { a.classList.toggle('on', j === i); if (j === i) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); }); const a = cats[i]; pill.style.opacity = a ? 1 : 0; if (a) { pill.style.width = a.offsetWidth + 'px'; pill.style.transform = `translateX(${a.offsetLeft}px)`; } dock.scrollTo({ left: a ? a.offsetLeft + a.offsetWidth / 2 - dock.clientWidth / 2 : 0, behavior: calm ? 'auto' : 'smooth' }); };
-  const remark = () => { const i = dockOn; dockOn = -2; mark(i); }; addEventListener('resize', remark); document.fonts?.ready.then(remark);
+  const remark = () => { const i = dockOn; dockOn = -2; mark(i); }; addEventListener('resize', remark); addEventListener('kickoff-lang', remark); document.fonts?.ready.then(remark);
 
   // ── item wall ──
   let ROWS = [];
@@ -65,7 +64,7 @@
   // ── other pages ──
   $('#rail').innerHTML = [['home', 'Home', 'Your rank, today\'s games, and what is on your car.'], ['tracker', 'Tracker', 'All your ranks, and anyone else\'s by name.'], ['presets', 'Presets', 'Save a full car and put it back in one click, or send it to a friend as a code.'], ['friends', 'Friends', 'Add friends with a code and compare ranks. No account needed.'], ['active', 'Active swaps', 'Everything you changed, with a Restore button on each line.'], ['settings', 'Settings', 'Look, sounds, overlay, and swaps that come back by themselves after a game update.']]
     .map(([f, t, d]) => `<figure><img src="img/page-${f}.webp" width="1280" height="820" loading="lazy" alt="${t} page of Kickoff"><figcaption><b>${t}</b>${d}</figcaption></figure>`).join('');
-  const rail = $('#rail'), figs = $$('figure', rail);
+  KT.apply($('#rail')); const rail = $('#rail'), figs = $$('figure', rail);
   const go = d => { const c = rail.scrollLeft + rail.clientWidth / 2; let i = 0, b = 1e9; figs.forEach((f, j) => { const q = Math.abs(f.offsetLeft + f.offsetWidth / 2 - c); if (q < b) { b = q; i = j; } }); const f = figs[clamp(i + d, 0, figs.length - 1)]; rail.scrollTo({ left: f.offsetLeft + f.offsetWidth / 2 - rail.clientWidth / 2, behavior: calm ? 'auto' : 'smooth' }); };
   $('#prev').onclick = () => go(-1); $('#next').onclick = () => go(1); rail.onkeydown = e => { if (e.key === 'ArrowRight') { go(1); e.preventDefault(); } if (e.key === 'ArrowLeft') { go(-1); e.preventDefault(); } };
 
@@ -111,7 +110,7 @@
   // ── tutorial player ──
   const vid = $('#vid'), seek = $('#seek'), PARTS = /*PARTS*/[[0, 'Open Kickoff'], [14.7, 'Pick the item you own'], [20.8, 'Pick the one you want'], [26.1, 'Change its colour'], [30.8, 'Press Swap'], [35.6, 'Do the whole car'], [53.6, 'Put it back'], [57.2, 'Play and check your rank']]/*END*/;
   const mmss = t => Math.floor(t / 60) + ':' + String(Math.floor(t % 60)).padStart(2, '0'), PLAY = '<path d="M8 5v14l11-7z"/>', PAUSE = '<path d="M7 5h3v14H7zM14 5h3v14h-3z" stroke="none"/>';
-  $('#parts').innerHTML = PARTS.map(([t, n], i) => `<li><button data-i="${i}">${n}<small>${mmss(t)}</small></button></li>`).join(''); const pb = $$('#parts button');
+  $('#parts').innerHTML = PARTS.map(([t, n], i) => `<li><button data-i="${i}">${n}<small>${mmss(t)}</small></button></li>`).join(''); KT.apply($('#parts')); const pb = $$('#parts button');
   const toggle = () => vid.paused ? vid.play().catch(() => { }) : vid.pause();
   vid.onclick = $('#bigplay').onclick = $('#pp').onclick = toggle;
   vid.onplay = vid.onpause = () => { player.classList.toggle('going', !vid.paused); player.classList.add('used'); $('#pp svg').innerHTML = vid.paused ? PLAY : PAUSE; };
@@ -123,29 +122,7 @@
   $$('[data-watch]').forEach(a => a.addEventListener('click', () => { vid.play().catch(() => { }); }));
   new IntersectionObserver(([e]) => { if (!e.isIntersecting) vid.pause(); }).observe(player);
 
-  // ── smoke behind the page ──
-  const cv = $('#smoke'), gl = cv.getContext('webgl', { alpha: false, antialias: false, powerPreference: 'low-power' });
-  if (gl) {
-    const sh = (t, s) => { const o = gl.createShader(t); gl.shaderSource(o, s); gl.compileShader(o); return o; }, pg = gl.createProgram();
-    gl.attachShader(pg, sh(gl.VERTEX_SHADER, 'attribute vec2 a;varying vec2 v;void main(){v=a;gl_Position=vec4(a,0,1);}'));
-    gl.attachShader(pg, sh(gl.FRAGMENT_SHADER, `precision highp float;varying vec2 v;uniform float T,Y,R;
-float h(vec2 p){p=fract(p*vec2(.1031,.1030));p+=dot(p,p.yx+33.33);return fract((p.x+p.y)*p.x);}
-float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
-float fb(vec2 p){float a=.5,s=0.;for(int i=0;i<5;i++){s+=a*n(p);p=p*2.03+7.1;a*=.5;}return s;}
-void main(){vec2 p=v*vec2(R,1.)*.5;p.y-=Y*.5;vec3 c=vec3(.020,.032,.072);float w=fb(p*1.6+vec2(T*.03,-T*.02)+20.),w2=fb(p*2.4+w*1.6+vec2(-T*.04,T*.015)+40.);
-float s=sin(Y*1.1),a=p.y+Y*.5+.30-p.x*(.5+s*.2)+(w-.5)*.7,b=p.y+Y*.5-.34+p.x*(.42-s*.3)+(w2-.5)*.7;
-c+=vec3(.03,.30,1.)*exp(-a*a*8.)*(.15+w2*1.05)*.55;c+=vec3(1.,.36,.06)*exp(-b*b*13.)*(w*w*1.7)*.50;gl_FragColor=vec4(c+(h(gl_FragCoord.xy+T)-.5)/200.,1);}`));
-    gl.linkProgram(pg); gl.useProgram(pg); gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW); gl.enableVertexAttribArray(0); gl.bindAttribLocation(pg, 0, 'a'); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
-    const uT = gl.getUniformLocation(pg, 'T'), uY = gl.getUniformLocation(pg, 'Y'), uR = gl.getUniformLocation(pg, 'R'); let t0 = 0;
-    const size = () => { const q = Math.min(1, 640 / innerWidth); cv.width = innerWidth * q; cv.height = innerHeight * q; gl.viewport(0, 0, cv.width, cv.height); t0 = 0; }; addEventListener('resize', size); size();
-    const draw = t => { if (t - t0 > 32 && !document.hidden) { t0 = t; gl.uniform1f(uT, calm ? 8 : t / 1000 + 8); gl.uniform1f(uY, -scrollY / innerHeight * .35); gl.uniform1f(uR, cv.width / cv.height); gl.drawArrays(gl.TRIANGLES, 0, 3); } requestAnimationFrame(draw); }; requestAnimationFrame(draw);
-  }
-
-  // ── nav, copy, newest version ──
-  const links = $$('#nav nav a'), marks = links.map(a => $(a.hash)), spy = new IntersectionObserver(es => es.forEach(e => links[marks.indexOf(e.target)].classList.toggle('on', e.isIntersecting)), { rootMargin: '-45% 0px -45% 0px' }); marks.forEach(m => spy.observe(m));
-  $('#copysha').onclick = async () => { const b = $('#copysha'); try { await navigator.clipboard.writeText($('#sha').textContent); b.textContent = 'Copied'; } catch { const r = document.createRange(); r.selectNodeContents($('#sha')); getSelection().removeAllRanges(); getSelection().addRange(r); b.textContent = 'Selected'; } setTimeout(() => b.textContent = 'Copy', 1600); };
-  fetch('https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/manifest.json').then(r => r.json()).then(m => {
-    if (!/^\d+\.\d+\.\d+$/.test(m.version) || !/^https:\/\/raw\.githubusercontent\.com\/samosdudz-boop\/kickoff-updates\//.test(m.exe.url)) return;
-    $$('[data-ver]').forEach(e => e.textContent = m.version); $$('[data-dl]').forEach(e => e.href = m.exe.url); $$('[data-size]').forEach(e => e.textContent = (m.exe.size / 1e6).toFixed(1) + ' MB'); $('#sha').textContent = m.exe.sha256;
-  }).catch(() => { });
+  // ── nav, copy ──
+  const links = $$('#nav nav a[href^="#"]'), marks = links.map(a => $(a.hash)), spy = new IntersectionObserver(es => es.forEach(e => links[marks.indexOf(e.target)].classList.toggle('on', e.isIntersecting)), { rootMargin: '-45% 0px -45% 0px' }); marks.forEach(m => spy.observe(m));
+  $('#copysha').onclick = async () => { const b = $('#copysha'); try { await navigator.clipboard.writeText($('#sha').textContent); b.textContent = KT.t('Copied'); } catch { const r = document.createRange(); r.selectNodeContents($('#sha')); getSelection().removeAllRanges(); getSelection().addRange(r); b.textContent = KT.t('Selected'); } setTimeout(() => b.textContent = KT.t('Copy'), 1600); };
 }

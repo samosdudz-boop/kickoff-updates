@@ -6,6 +6,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Kickoff is a Windows app that swaps the items on your Rocket League car and shows ranks while you play.">
 <link rel="canonical" href="https://samosdudz-boop.github.io/kickoff-updates/">
+<link rel="alternate" hreflang="en" href="https://samosdudz-boop.github.io/kickoff-updates/?lang=en">
+<link rel="alternate" hreflang="fr" href="https://samosdudz-boop.github.io/kickoff-updates/?lang=fr">
 <meta name="theme-color" content="#060a16">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Kickoff item swapper">
@@ -24,12 +26,13 @@
 
 <header id="nav">
   <a class="logo" href="#top"><img src="img/logo.png" alt="" width="34" height="34">Kickoff</a>
-  <nav aria-label="Sections"><a href="#swap">What it does</a><a href="#tutorial">Tutorial</a><a href="#pages">Screens</a><a href="#questions">Questions</a></nav>
+  <nav aria-label="Sections"><a href="#swap">What it does</a><a href="#tutorial">Tutorial</a><a href="#pages">Screens</a><a href="#questions">Questions</a><a href="news.html">What's new</a></nav>
+  <div class="lang" role="group" aria-label="Language"><button data-lang="en" data-raw>EN</button><button data-lang="fr" data-raw>FR</button></div>
   <a class="btn small" href="#get">Download</a>
   <i id="prog" aria-hidden="true"></i>
 </header>
 
-<nav id="dock" aria-label="Categories"><i aria-hidden="true"></i><a href="#swap">Swap</a><a href="#garage">Garage</a><a href="#overlay">Overlay</a><a href="#match">Matches</a><a href="#history">History</a><a class="m" href="#tutorial">Tutorial</a><a class="m" href="#items">Items</a><a class="m" href="#pages">Screens</a><a class="m" href="#questions">Questions</a></nav>
+<nav id="dock" aria-label="Categories"><i aria-hidden="true"></i><a href="#swap">Swap</a><a href="#garage">Garage</a><a href="#overlay">Overlay</a><a href="#match">Matches</a><a href="#history">History</a><a class="m" href="#tutorial">Tutorial</a><a class="m" href="#items">Items</a><a class="m" href="#pages">Screens</a><a class="m" href="#questions">Questions</a><a class="m" href="news.html">News</a></nav>
 
 <main>
 <section class="story" id="top">
@@ -46,7 +49,7 @@
         <h1>Swap the items on your Rocket League car</h1>
         <p>Pick the one you own, pick the one you want to see, press Swap. Kickoff also shows everyone's rank while you play.</p>
         <div class="row"><a class="btn" data-dl href="https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-2.4.1.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m-5-4.5 5 5 5-5M4 20h16"/></svg>Download for Windows</a><a class="btn ghost" href="#tutorial" data-watch><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>Watch the tutorial</a></div>
-        <p class="fine">Version <span data-ver>2.4.1</span>, <span data-size>6.7 MB</span>. Only you see the swapped items.</p>
+        <p class="fine">Version <span data-ver>2.4.1</span>, <span data-size>6.7 MB</span>. Only you see the swapped items. <a href="news.html">What's new</a></p>
       </div>
     </div>
     <div class="chap" data-k="1" id="swap"><div>
@@ -81,6 +84,7 @@
       <div class="bar"><button id="pp" aria-label="Play or pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><input id="seek" type="range" min="0" max="1000" value="0" aria-label="Position in the video"><span id="clock">0:00</span><button id="mute" aria-label="Sound on or off"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h4l5 4v-13l-5 4z"/><path class="w" d="M16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/><path class="x" d="m17 10 4 4m0-4-4 4"/></svg></button><button id="full" aria-label="Full screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>
     </div>
     <ol id="parts"></ol>
+    <p class="only-fr" data-raw>La vidéo et l'app sont en anglais, mais tout se suit à l'image.</p>
   </div>
 </section>
 
@@ -115,9 +119,10 @@
     <div class="row"><a class="btn big" data-dl href="https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-2.4.1.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m-5-4.5 5 5 5-5M4 20h16"/></svg>Download <span data-ver>2.4.1</span></a></div>
     <details><summary>Check the file</summary><div class="sha"><code id="sha">d76167fed7ebe351d3a049557dc4562269142997a08955185f013d7df2dc42e8</code><button class="btn small" id="copysha">Copy</button></div></details>
   </div>
-  <footer class="wrap"><p>Kickoff is a fan project. It is not made, approved or supported by Psyonix or Epic Games. Rocket League and its items belong to Psyonix LLC.</p><p><a href="https://github.com/samosdudz-boop/kickoff-updates">Releases on GitHub</a></p></footer>
+  <footer class="wrap"><p>Kickoff is a fan project. It is not made, approved or supported by Psyonix or Epic Games. Rocket League and its items belong to Psyonix LLC.</p><p><a href="news.html">What's new</a></p><p><a href="https://github.com/samosdudz-boop/kickoff-updates">Releases on GitHub</a></p></footer>
 </section>
 </main>
+<script src="common.js"></script>
 <script src="main.js"></script>
 </body>
 </html>
