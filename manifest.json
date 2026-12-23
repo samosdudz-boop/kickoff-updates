@@ -2,9 +2,9 @@
   "announcements": [],
   "blocked": [],
   "exe": {
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-2.1.0.exe",
-    "sha256": "33ad60a9a5ac807140a39b509c3017c3ac16fa1585caa85b197f2791dbd804cc",
-    "size": 6495744
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-2.2.0.exe",
+    "sha256": "8eee3ccad75a9c8fd24ff09deb35c9c70b4b6e18ecdf1891b7bf98c9f088b31b",
+    "size": 6551552
   },
   "items": {
     "sha256": "47daeacbb7e63c47bf1db2ca772ee343abf7e837a5bbc0689ed1d8f9cf2ed6b0",
@@ -16,6 +16,6 @@
     "sha256": "95fd8599fdd6d8d008ac631e0d30284c9b87bc612a11ebd2bfed4a1adeb6281c",
     "size": 85635
   },
-  "notes": "Lobby ranks fixed: other players' MMR no longer goes missing, and players you met before show up at once.\nNew Tracker: both teams side by side, and a full card for any player (every rank, MMR over time).\nLook up a player by name without leaving the app.\nSettings are now centred and sorted into four tabs.\nReplay upload has been removed.",
-  "version": "2.1.0"
+  "notes": "Your MMR is now the latest one, estimated right after a match and confirmed a few minutes later. New: all your ranks in the Tracker, a rebuilt Admin page, a better MMR chart in History.",
+  "version": "2.2.0"
 }
