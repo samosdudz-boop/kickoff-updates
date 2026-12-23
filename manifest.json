@@ -2,9 +2,9 @@
   "announcements": [],
   "blocked": [],
   "exe": {
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-2.5.0.exe",
-    "sha256": "9acb7678a61c852541a858515df2b2c05fd1d7cfc095ec322371c88662ca2695",
-    "size": 6755328
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-2.5.1.exe",
+    "sha256": "db96aa4d165b587a435c218775288e54341298fd94201bb6cbd9b953329775d6",
+    "size": 6768640
   },
   "items": {
     "sha256": "47daeacbb7e63c47bf1db2ca772ee343abf7e837a5bbc0689ed1d8f9cf2ed6b0",
@@ -16,6 +16,6 @@
     "size": 85635,
     "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/keys-95fd8599.txt"
   },
-  "notes": "Fake lag: press F8 in game for a pretend 999 ping in your overlay, only on your screen. Turn it on in Tracker, under In-game overlay.",
-  "version": "2.5.0"
+  "notes": "New Tools page with the fake lag: choose any key, start it with a button, and see at once if the key and the game window are fine. It now works with the overlay off too.",
+  "version": "2.5.1"
 }
