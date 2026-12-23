@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kickoff item swapper</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kickoff is a Windows app that swaps the items on your Rocket League car and shows ranks while you play.">
+<link rel="canonical" href="https://samosdudz-boop.github.io/kickoff-updates/">
+<meta name="theme-color" content="#060a16">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kickoff item swapper">
+<meta property="og:description" content="Swap the items on your Rocket League car and see ranks while you play. Windows app.">
+<meta property="og:url" content="https://samosdudz-boop.github.io/kickoff-updates/">
+<meta property="og:image" content="https://samosdudz-boop.github.io/kickoff-updates/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className = 'js'</script>
+</head>
+<body>
+<canvas id="smoke" aria-hidden="true"></canvas>
+
+<header id="nav">
+  <a class="logo" href="#top"><img src="img/logo.png" alt="" width="34" height="34">Kickoff</a>
+  <nav aria-label="Sections"><a href="#swap">What it does</a><a href="#tutorial">Tutorial</a><a href="#pages">Screens</a><a href="#questions">Questions</a></nav>
+  <a class="btn small" href="#get">Download</a>
+  <i id="prog" aria-hidden="true"></i>
+</header>
+
+<nav id="dock" aria-label="Categories"><i aria-hidden="true"></i><a href="#swap">Swap</a><a href="#garage">Garage</a><a href="#overlay">Overlay</a><a href="#match">Matches</a><a href="#history">History</a><a class="m" href="#tutorial">Tutorial</a><a class="m" href="#items">Items</a><a class="m" href="#pages">Screens</a><a class="m" href="#questions">Questions</a></nav>
+
+<main>
+<section class="story" id="top">
+  <div class="stick">
+    <video id="jets" muted playsinline preload="auto" aria-hidden="true" poster="img/jets.webp"><source src="media/jets.mp4" type="video/mp4"></video>
+    <div class="space"><div class="win" id="win">
+      <div class="glass"><div class="screen" id="screen"></div><i class="shine"></i></div>
+      <div id="chips" aria-hidden="true"></div>
+    </div></div>
+  </div>
+  <div class="chaps">
+    <div class="chap hero" data-k="0">
+      <div>
+        <h1>Swap the items on your Rocket League car</h1>
+        <p>Pick the one you own, pick the one you want to see, press Swap. Kickoff also shows everyone's rank while you play.</p>
+        <div class="row"><a class="btn" data-dl href="https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-2.4.1.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m-5-4.5 5 5 5-5M4 20h16"/></svg>Download for Windows</a><a class="btn ghost" href="#tutorial" data-watch><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>Watch the tutorial</a></div>
+        <p class="fine">Version <span data-ver>2.4.1</span>, <span data-size>6.7 MB</span>. Only you see the swapped items.</p>
+      </div>
+    </div>
+    <div class="chap" data-k="1" id="swap"><div>
+      <h2>Two clicks and a button</h2>
+      <p>Choose the item you wear, then the one you want. Search by name, filter by rarity, pick a colour if you like. Your original file is copied to a safe place first.</p>
+    </div></div>
+    <div class="chap right" data-k="2" id="garage"><div>
+      <h2>Build the whole car at once</h2>
+      <p>The Garage has a slot for each of the 13 categories. Fill the ones you want and press Apply everything. If the game is open, it waits and does it when you close it.</p>
+    </div></div>
+    <div class="chap" data-k="3" id="overlay"><div>
+      <h2>Your rank on top of the game</h2>
+      <p>MMR, wins and streak sit in a corner while you play. Hold Tab to see the rank of everyone in the match. Move the card, resize it, make it see-through.</p>
+    </div></div>
+    <div class="chap right" data-k="4" id="match"><div>
+      <h2>Open any match again</h2>
+      <p>Scoreboard, ranks, every goal with its speed, and your numbers next to your own average.</p>
+    </div></div>
+    <div class="chap" data-k="5" id="history"><div>
+      <h2>Find out where you win</h2>
+      <p>Win rate by map and by hour, your best teammate, and your MMR over the last month.</p>
+    </div></div>
+  </div>
+</section>
+
+<section class="tuto" id="tutorial">
+  <div class="wrap">
+    <h2>Watch it once, then do it</h2>
+    <div class="player" id="player">
+      <video id="vid" playsinline preload="metadata" poster="img/tutorial.webp"><source src="media/tutorial.mp4" type="video/mp4"></video>
+      <button id="bigplay" aria-label="Play the tutorial"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+      <div class="bar"><button id="pp" aria-label="Play or pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><input id="seek" type="range" min="0" max="1000" value="0" aria-label="Position in the video"><span id="clock">0:00</span><button id="mute" aria-label="Sound on or off"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h4l5 4v-13l-5 4z"/><path class="w" d="M16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/><path class="x" d="m17 10 4 4m0-4-4 4"/></svg></button><button id="full" aria-label="Full screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>
+    </div>
+    <ol id="parts"></ol>
+  </div>
+</section>
+
+<section class="wall" id="items">
+  <div class="wrap"><h2>9,443 items in 13 categories</h2><p>Cars, decals, wheels, boosts, trails, goal explosions, toppers, antennas, paint finishes, engine sounds, banners, borders and anthems.</p></div>
+  <div class="tilt" id="tilt" aria-hidden="true"></div>
+</section>
+
+<section class="pages" id="pages">
+  <div class="wrap"><div class="head"><h2>The rest of the app</h2><div class="arrows"><button id="prev" aria-label="Previous screen"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button><button id="next" aria-label="Next screen"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button></div></div></div>
+  <div class="rail" id="rail" tabindex="0" aria-label="App screens"></div>
+  <p class="wrap fine">Real screens of Kickoff 2.4. The players and matches in them are made up.</p>
+</section>
+
+<section class="faq" id="questions">
+  <div class="wrap split"><h2>Before you install</h2><div>
+    <details open><summary>Can other players see my swapped items?</summary><p>No. The change is in the files on your PC, so only your screen shows it. Everyone else sees the item you really own.</p></details>
+    <details open><summary>Can I get banned?</summary><p>Nobody can promise you zero risk. Kickoff never touches the game's memory and leaves the anti-cheat alone, but it does change local game files, and Psyonix does not approve that. Use it at your own risk, and press Restore if you want the original files back.</p></details>
+    <details><summary>Does every item work?</summary><p>No. Most do, but around 180 files are locked with a key nobody has published, and some pairs can make the game crash. Kickoff marks the risky ones before you apply them.</p></details>
+    <details><summary>Why does Windows warn me about the file?</summary><p>The app is not signed with a paid certificate, so Windows does not know it yet. Compare the SHA-256 below with your file if you want to be sure it is the right one.</p></details>
+    <details><summary>How do I go back?</summary><p>Open Active and press Restore on one item, or Restore all. The backup goes back exactly as it was. You can also use the file check in Epic or Steam.</p></details>
+    <details><summary>Epic or Steam?</summary><p>Kickoff looks for both and finds the game folder by itself. You can also choose the folder by hand.</p></details>
+  </div></div>
+</section>
+
+<section class="get" id="get">
+  <video id="jets2" muted loop playsinline preload="none" aria-hidden="true" poster="img/jets.webp"><source src="media/jets.mp4" type="video/mp4"></video>
+  <div class="wrap">
+    <img src="img/logo.png" alt="" width="96" height="96">
+    <h2>Get Kickoff</h2>
+    <p>One file, nothing to install. It finds the game by itself and updates from inside the app.</p>
+    <div class="row"><a class="btn big" data-dl href="https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-2.4.1.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m-5-4.5 5 5 5-5M4 20h16"/></svg>Download <span data-ver>2.4.1</span></a></div>
+    <details><summary>Check the file</summary><div class="sha"><code id="sha">d76167fed7ebe351d3a049557dc4562269142997a08955185f013d7df2dc42e8</code><button class="btn small" id="copysha">Copy</button></div></details>
+  </div>
+  <footer class="wrap"><p>Kickoff is a fan project. It is not made, approved or supported by Psyonix or Epic Games. Rocket League and its items belong to Psyonix LLC.</p><p><a href="https://github.com/samosdudz-boop/kickoff-updates">Releases on GitHub</a></p></footer>
+</section>
+</main>
+<script src="main.js"></script>
+</body>
+</html>
