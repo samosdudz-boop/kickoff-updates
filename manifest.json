@@ -2,9 +2,9 @@
   "announcements": [],
   "blocked": [],
   "exe": {
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-2.2.0.exe",
-    "sha256": "8eee3ccad75a9c8fd24ff09deb35c9c70b4b6e18ecdf1891b7bf98c9f088b31b",
-    "size": 6551552
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-2.3.0.exe",
+    "sha256": "760b1a781fc900cd77492ccc2845d06189ae325d2f17a78b09ed67fe7f568523",
+    "size": 6600704
   },
   "items": {
     "sha256": "47daeacbb7e63c47bf1db2ca772ee343abf7e837a5bbc0689ed1d8f9cf2ed6b0",
@@ -16,6 +16,6 @@
     "sha256": "95fd8599fdd6d8d008ac631e0d30284c9b87bc612a11ebd2bfed4a1adeb6281c",
     "size": 85635
   },
-  "notes": "Your MMR is now the latest one, estimated right after a match and confirmed a few minutes later. New: all your ranks in the Tracker, a rebuilt Admin page, a better MMR chart in History.",
-  "version": "2.2.0"
+  "notes": "New launch intro with rebuilt jets, smoke and sky. Categories now have pictures, colours and groups. Your MMR no longer switches to your tournament rating, and it is refreshed more often.",
+  "version": "2.3.0"
 }
