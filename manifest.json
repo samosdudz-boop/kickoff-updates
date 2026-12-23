@@ -2,9 +2,9 @@
   "announcements": [],
   "blocked": [],
   "exe": {
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-2.0.0.exe",
-    "sha256": "084c4334aefec531782fb3837a6abecf6c48f8961e1c27a6aa4927a574e3928c",
-    "size": 6481920
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-2.1.0.exe",
+    "sha256": "33ad60a9a5ac807140a39b509c3017c3ac16fa1585caa85b197f2791dbd804cc",
+    "size": 6495744
   },
   "items": {
     "sha256": "47daeacbb7e63c47bf1db2ca772ee343abf7e837a5bbc0689ed1d8f9cf2ed6b0",
@@ -16,6 +16,6 @@
     "sha256": "95fd8599fdd6d8d008ac631e0d30284c9b87bc612a11ebd2bfed4a1adeb6281c",
     "size": 85635
   },
-  "notes": "New launch intro: two jets cross and leave their smoke behind.\nNew Home page: your rank, today's games, what is on your car, and a button to start Rocket League.\nThe preview is gone: the right-hand page is now all about the colour, with a bigger picker and your recent colours.\nNew page headers and backgrounds, and the app closes at once.",
-  "version": "2.0.0"
+  "notes": "Lobby ranks fixed: other players' MMR no longer goes missing, and players you met before show up at once.\nNew Tracker: both teams side by side, and a full card for any player (every rank, MMR over time).\nLook up a player by name without leaving the app.\nSettings are now centred and sorted into four tabs.\nReplay upload has been removed.",
+  "version": "2.1.0"
 }
