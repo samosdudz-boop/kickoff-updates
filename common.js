@@ -56,6 +56,8 @@ window.KT = (() => {
     // download, footer
     'Get Kickoff': 'Prends Kickoff',
     'One file, nothing to install. It finds the game by itself and updates from inside the app.': "Un seul fichier, rien à installer. L'app trouve le jeu toute seule et se met à jour depuis l'intérieur.",
+    'Join the Discord': 'Rejoindre le Discord', 'Kickoff on Discord': 'Kickoff sur Discord', 'Discord': 'Discord',
+    'You can also ask the other players, or open a ticket on Discord.': 'Tu peux aussi demander aux autres joueurs, ou ouvrir un ticket sur Discord.',
     'Check the file': 'Vérifier le fichier', 'Copy': 'Copier', 'Copied': 'Copié', 'Selected': 'Sélectionné',
     'Kickoff is a fan project. It is not made, approved or supported by Psyonix or Epic Games. Rocket League and its items belong to Psyonix LLC.': "Kickoff est un projet de fan. Il n'est ni fait, ni approuvé, ni soutenu par Psyonix ou Epic Games. Rocket League et ses items appartiennent à Psyonix LLC.",
     'Releases on GitHub': 'Versions sur GitHub',
@@ -111,6 +113,8 @@ c+=vec3(.03,.30,1.)*exp(-a*a*8.)*(.15+w2*1.05)*.55;c+=vec3(1.,.36,.06)*exp(-b*b*
   window.KNEWEST = fetch('https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/manifest.json').then(r => r.json()).then(m => {
     if (!/^\d+\.\d+\.\d+$/.test(m.version) || !/^https:\/\/raw\.githubusercontent\.com\/samosdudz-boop\/kickoff-updates\//.test(m.exe.url)) return null;
     const all = s => document.querySelectorAll(s);
+    // the invite the staff set in the app; none there means the Discord is closed
+    const dc = /^https:\/\/discord\.gg\/[\w-]{2,40}$/.test(m.discord || '') ? m.discord : ''; all('[data-discord]').forEach(e => { if (dc) e.href = dc; e.hidden = !dc; }); all('[data-discordbox]').forEach(e => e.hidden = !dc);
     all('[data-ver]').forEach(e => e.textContent = m.version); all('[data-dl]').forEach(e => e.href = m.exe.url); all('[data-size]').forEach(e => { e.textContent = (m.exe.size / 1e6).toFixed(1) + ' MB'; KT.apply(e); }); all('#sha').forEach(e => e.textContent = m.exe.sha256);
     return m;
   }).catch(() => null);

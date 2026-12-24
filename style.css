@@ -98,6 +98,10 @@ summary{cursor:pointer;font-weight:650;list-style:none}summary::-webkit-details-
 .get summary{min-height:44px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:5px;font-size:16px}.sha{display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:center;background:#0a1226e6;padding:12px 14px;border-radius:14px}code{overflow-wrap:anywhere;font:500 14px/1.4 ui-monospace,Consolas,monospace}
 footer{display:flex;justify-content:space-between;gap:12px 40px;flex-wrap:wrap;text-align:left;padding-block:60px 28px}footer p{font-size:14.5px!important;color:var(--soft)!important}
 
+/* discord */
+.dc{fill:currentColor;stroke:none}.disc{width:44px;height:44px;flex:none;display:grid;place-items:center;border-radius:12px;color:#fff;background:#5865f2;transition:transform .25s,box-shadow .25s}.disc:hover{transform:translateY(-2px);box-shadow:0 10px 30px #5865f288}
+.get .btn.ghost{background:#5865f2}.get .btn.ghost:hover{box-shadow:0 14px 40px #5865f288}.faq details p+p{padding-top:0}.faq details p a{color:#0b4fe0;font-weight:700;text-decoration:underline;text-underline-offset:3px}footer p a+a{margin-left:22px}[data-discord][hidden],[data-discordbox][hidden]{display:none}
+
 /* what's new */
 .news main{padding-top:150px}.news .top{display:grid;gap:18px;margin-bottom:84px}.news .top p{font-size:19px;color:#d5e0f7}
 .line{position:relative;padding-left:44px}.line::before,#trail{content:"";position:absolute;left:4px;top:14px;bottom:0;width:6px;border-radius:3px;background:#ffffff1c}#trail{background:linear-gradient(var(--orange),#ff7a2499 30%,var(--cyan));transform-origin:0 0;transform:scaleY(0);box-shadow:0 0 26px #ff7a2466}
@@ -113,7 +117,7 @@ footer{display:flex;justify-content:space-between;gap:12px 40px;flex-wrap:wrap;t
   .chap.hero p{max-width:none}
   .lang button{min-height:36px}.news main{padding-top:112px}.news .top{margin-bottom:56px}.line{padding-left:32px}#log>li{grid-template-columns:minmax(0,1fr);padding-bottom:72px}#log>li::before{left:-34px}.what img{margin-top:22px;border-radius:10px}
   #nav{gap:12px}#nav .lang{margin-left:auto}#nav .lang+.btn{margin-left:0}
-  #nav nav{display:none}#nav .btn{margin-left:auto}#nav{padding:0 16px}
+  .disc{display:none}#nav nav{display:none}#nav .btn{margin-left:auto}#nav{padding:0 16px}
   .win{--w:min(150vw,1100px)}
   .chap,.chap.right{align-items:flex-end;justify-content:stretch;padding:0 0 0}.chap>div,.chap.hero>div{width:100%;padding:90px 20px 34px;background:linear-gradient(#060a1600,#060a16f2 26%)}
   .chap{min-height:150vh}.chap.hero{min-height:100svh}.chap.hero>div{padding-bottom:88px}.chap:last-child{padding-bottom:12vh}
