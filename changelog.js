@@ -1,7 +1,7 @@
 // Newest first. A version published in the app but not listed here is added on top from its own notes.
 window.CHANGELOG = [
-  { v: '2.7.0', d: '2026-12-24', img: 'menu', en: 'A simpler menu', fr: 'Un menu plus simple', li: [
-    ['The left menu is sorted: click My car, Matches or Settings and its pages open right next to it.', "Le menu de gauche est rangé : clique sur My car, Matches ou Settings et ses pages s'ouvrent juste à côté."],
+  { v: '2.7.1', from: '2.7.0', d: '2026-12-24', img: 'menu', en: 'A simpler menu', fr: 'Un menu plus simple', li: [
+    ['The left menu is sorted: click My car, Matches or Settings and its pages unfold right below it.', "Le menu de gauche est rangé : clique sur My car, Matches ou Settings et ses pages se déplient juste en dessous."],
     ['Creations are checked by the staff before they go in the game. You get a message when yours is accepted.', "Les créations sont vérifiées par le staff avant d'aller dans le jeu. Tu reçois un message quand la tienne est acceptée."],
     ['Kickoff sends your player ID and app version to its server, to count who is online. Nothing else.', "Kickoff envoie ton ID joueur et la version de l'app à son serveur, pour compter qui est en ligne. Rien d'autre."]] },
   { v: '2.6.0', d: '2026-12-23', img: 'create', en: 'Make your own boost', fr: 'Crée ton propre boost', li: [
