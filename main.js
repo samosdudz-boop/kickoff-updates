@@ -58,7 +58,7 @@
 
   // ── item wall ──
   let ROWS = [];
-  const wall = n => { const pick = Array.from({ length: n }, (_, i) => i); tilt.innerHTML = '<div>' + [0, 1, 2, 3, 4].map(r => { const a = pick.filter(i => i % 5 === r); return `<div class="r">${[...a, ...a, ...a, ...a].map(i => `<img src="img/item-${i}.webp" alt="" loading="lazy" width="200" height="238">`).join('')}</div>`; }).join('') + '</div>'; ROWS = $$('.r', tilt); };
+  const wall = n => { const pick = Array.from({ length: n }, (_, i) => i); tilt.innerHTML = '<div>' + [0, 1, 2, 3, 4].map(r => { const a = pick.filter(i => i % 5 === r); return `<div class="r">${[...a, ...a, ...a, ...a].map(i => `<img src="img/item-${i}.webp" alt="" loading="lazy" width="200" height="220">`).join('')}</div>`; }).join('') + '</div>'; ROWS = $$('.r', tilt); };
   wall(33);
 
   // ── other pages ──
@@ -108,7 +108,7 @@
   requestAnimationFrame(frame);
 
   // ── tutorial player ──
-  const vid = $('#vid'), seek = $('#seek'), PARTS = /*PARTS*/[[0, 'Open Kickoff'], [14.7, 'Pick the item you own'], [20.8, 'Pick the one you want'], [26.1, 'Change its colour'], [30.8, 'Press Swap'], [35.6, 'Do the whole car'], [53.6, 'Put it back'], [57.2, 'Play and check your rank']]/*END*/;
+  const vid = $('#vid'), seek = $('#seek'), PARTS = /*PARTS*/[[0, 'Open Kickoff'], [14.7, 'Pick the item you own'], [22, 'Pick the one you want'], [27.4, 'Change its colour'], [32.1, 'Press Swap'], [36.9, 'Do the whole car'], [54.5, 'Put it back'], [58, 'Play and check your rank']]/*END*/;
   const mmss = t => Math.floor(t / 60) + ':' + String(Math.floor(t % 60)).padStart(2, '0'), PLAY = '<path d="M8 5v14l11-7z"/>', PAUSE = '<path d="M7 5h3v14H7zM14 5h3v14h-3z" stroke="none"/>';
   $('#parts').innerHTML = PARTS.map(([t, n], i) => `<li><button data-i="${i}">${n}<small>${mmss(t)}</small></button></li>`).join(''); KT.apply($('#parts')); const pb = $$('#parts button');
   const toggle = () => vid.paused ? vid.play().catch(() => { }) : vid.pause();

@@ -1,5 +1,9 @@
 // Newest first. A version published in the app but not listed here is added on top from its own notes.
 window.CHANGELOG = [
+  { v: '3.0.2', d: '2026-12-24', img: 'pictures', en: 'Every picture, right away', fr: 'Toutes les images, tout de suite', li: [
+    ['The item pictures come in one go, the first time you open Kickoff. After that they show at once, even offline.', "Les images des items arrivent d'un coup, au premier lancement. Ensuite elles s'affichent tout de suite, même hors ligne."],
+    ['Cars and wheels that only had a plain icon have their real picture: Merc, Venom, Nemesis, Mantis, Jeep Wrangler, OEM...', "Les voitures et les roues qui n'avaient qu'une simple icône ont leur vraie image : Merc, Venom, Nemesis, Mantis, Jeep Wrangler, OEM..."],
+    ['No more black square behind the flags and some wheels.', "Plus de carré noir derrière les drapeaux et certaines roues."]] },
   { v: '3.0.1', d: '2026-12-24', img: 'simple', en: 'A calmer menu', fr: 'Un menu plus calme', li: [
     ['The menu on the left is a plain list now: an icon, a name, round corners. The hexagons and the turning circles are gone.', "Le menu de gauche est une simple liste : une icône, un nom, des coins ronds. Fini les hexagones et les cercles qui tournent."],
     ['When something waits for you, the number sits on the line itself.', "Quand quelque chose t'attend, le nombre est directement sur la ligne."]] },
