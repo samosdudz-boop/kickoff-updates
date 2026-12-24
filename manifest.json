@@ -3,9 +3,9 @@
   "blocked": [],
   "discord": "https://discord.gg/zfZ3mjUNqv",
   "exe": {
-    "sha256": "760a2f0c9546e52153036c635663d99cfb6500439369715a1e0907fad0e125f4",
-    "size": 7512064,
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-3.0.2.exe"
+    "sha256": "2ad82bec4b9624711ae65b2539e51990538a506e22d2d6c451ebfa41f5d7b243",
+    "size": 7578112,
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-3.1.0.exe"
   },
   "items": {
     "sha256": "47daeacbb7e63c47bf1db2ca772ee343abf7e837a5bbc0689ed1d8f9cf2ed6b0",
@@ -17,7 +17,7 @@
     "size": 85635,
     "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/keys-95fd8599.txt"
   },
-  "notes": "Item pictures come in one go on the first launch, then show at once, even offline. Cars and wheels that only had a plain icon have their real picture. No more black square behind the flags.",
+  "notes": "New: Spawner. Pick any item and it shows up in your Rocket League inventory, with its picture. Only you can see it.",
   "staffKeys": [
     {
       "key": "ae2d520ccf51fa65ea7b3f7f711012c9b45dc149a04096bcc714f68b2c3d578c",
@@ -28,5 +28,5 @@
       "who": "7f5012"
     }
   ],
-  "version": "3.0.2"
+  "version": "3.1.0"
 }
