@@ -1,5 +1,9 @@
 // Newest first. A version published in the app but not listed here is added on top from its own notes.
 window.CHANGELOG = [
+  { v: '3.1.0', d: '2026-12-24', img: 'spawner', en: 'Spawn any item', fr: "Fais apparaître n'importe quel item", li: [
+    ['New Spawner page: pick any item and it shows up in your Rocket League inventory. Only you can see it.', "Nouvelle page Spawner : choisis n'importe quel item et il apparaît dans ton inventaire Rocket League. Toi seul le vois."],
+    ['It takes the place of an item everyone has, like the Standard boost, or of one you own. Equip that one in the game to use it: the name stays the same.', "Il prend la place d'un item que tout le monde a, comme le boost Standard, ou d'un item à toi. Équipe celui-là dans le jeu pour l'utiliser : le nom ne change pas."],
+    ["The garage shows the new item's picture.", "Le garage montre l'image du nouvel item."]] },
   { v: '3.0.2', d: '2026-12-24', img: 'pictures', en: 'Every picture, right away', fr: 'Toutes les images, tout de suite', li: [
     ['The item pictures come in one go, the first time you open Kickoff. After that they show at once, even offline.', "Les images des items arrivent d'un coup, au premier lancement. Ensuite elles s'affichent tout de suite, même hors ligne."],
     ['Cars and wheels that only had a plain icon have their real picture: Merc, Venom, Nemesis, Mantis, Jeep Wrangler, OEM...', "Les voitures et les roues qui n'avaient qu'une simple icône ont leur vraie image : Merc, Venom, Nemesis, Mantis, Jeep Wrangler, OEM..."],
