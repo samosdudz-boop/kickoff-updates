@@ -2,9 +2,9 @@
   "announcements": [],
   "blocked": [],
   "exe": {
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-2.8.0.exe",
-    "sha256": "d403710ff0e4c3965a14df880d21d46c4044f077e4cbce9dbb846c4f2a25dec6",
-    "size": 7315456
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-3.0.0.exe",
+    "sha256": "39c2d79975b2af5722a87a169df3f8d1d3be760b566cd95a1ed29574dc7a3294",
+    "size": 7443456
   },
   "items": {
     "sha256": "47daeacbb7e63c47bf1db2ca772ee343abf7e837a5bbc0689ed1d8f9cf2ed6b0",
@@ -16,6 +16,6 @@
     "size": 85635,
     "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/keys-95fd8599.txt"
   },
-  "notes": "New Support page in Settings: write to the staff, and read the answer right there. Kickoff tells you when it is there. Exporting a backup works again.",
-  "version": "2.8.0"
+  "notes": "A whole new look: a little jet flies to the page you open, every category has its own colour, new font and new shapes. Support is now its own category, with a place for the Discord. Search anything from the bar at the top.",
+  "version": "3.0.0"
 }
