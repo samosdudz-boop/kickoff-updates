@@ -2,9 +2,9 @@
   "announcements": [],
   "blocked": [],
   "exe": {
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-2.7.0.exe",
-    "sha256": "ba8877e748f1beb305b89dbcab172b681137bbb3470243ecf792b05ce1606e7d",
-    "size": 7245312
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-2.7.1.exe",
+    "sha256": "d059349587cf0c0407ba83102b654607d472f52a6a04e52c54d8e17919a3ee8f",
+    "size": 7242240
   },
   "items": {
     "sha256": "47daeacbb7e63c47bf1db2ca772ee343abf7e837a5bbc0689ed1d8f9cf2ed6b0",
@@ -16,6 +16,6 @@
     "size": 85635,
     "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/keys-95fd8599.txt"
   },
-  "notes": "New left menu: pages are grouped, one click opens them. Creations are now checked by the staff before they go in the game.",
-  "version": "2.7.0"
+  "notes": "The left menu unfolds inside itself: nothing covers the page anymore.",
+  "version": "2.7.1"
 }
