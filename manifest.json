@@ -2,9 +2,9 @@
   "announcements": [],
   "blocked": [],
   "exe": {
-    "sha256": "39c2d79975b2af5722a87a169df3f8d1d3be760b566cd95a1ed29574dc7a3294",
-    "size": 7443456,
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-3.0.0.exe"
+    "sha256": "432d88e34819c98c3ff284c1c5ab2482df73b25384327194e65a9fe1999b7a30",
+    "size": 7436800,
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-3.0.1.exe"
   },
   "items": {
     "sha256": "47daeacbb7e63c47bf1db2ca772ee343abf7e837a5bbc0689ed1d8f9cf2ed6b0",
@@ -16,12 +16,12 @@
     "size": 85635,
     "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/keys-95fd8599.txt"
   },
-  "notes": "A whole new look: a little jet flies to the page you open, every category has its own colour, new font and new shapes. Support is now its own category, with a place for the Discord. Search anything from the bar at the top.",
+  "notes": "A simpler menu on the left: plain rows with the name next to the icon, round corners, no more hexagons.",
   "staffKeys": [
     {
       "key": "ae2d520ccf51fa65ea7b3f7f711012c9b45dc149a04096bcc714f68b2c3d578c",
       "who": "a6ec26"
     }
   ],
-  "version": "3.0.0"
+  "version": "3.0.1"
 }
