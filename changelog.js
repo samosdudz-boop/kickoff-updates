@@ -1,5 +1,8 @@
 // Newest first. A version published in the app but not listed here is added on top from its own notes.
 window.CHANGELOG = [
+  { v: '3.0.1', d: '2026-12-24', img: 'simple', en: 'A calmer menu', fr: 'Un menu plus calme', li: [
+    ['The menu on the left is a plain list now: an icon, a name, round corners. The hexagons and the turning circles are gone.', "Le menu de gauche est une simple liste : une icône, un nom, des coins ronds. Fini les hexagones et les cercles qui tournent."],
+    ['When something waits for you, the number sits on the line itself.', "Quand quelque chose t'attend, le nombre est directement sur la ligne."]] },
   { v: '3.0.0', d: '2026-12-24', img: 'flight', en: 'A whole new look', fr: 'Un tout nouveau look', li: [
     ['The left menu is a flight path: a little jet flies to the page you open and leaves its smoke behind.', "Le menu de gauche est un plan de vol : un petit avion vole jusqu'à la page que tu ouvres et laisse sa fumée derrière lui."],
     ['Every category has its own colour, and the whole page takes it. Prefer one colour everywhere? The themes in Settings still do that.', "Chaque catégorie a sa couleur, et toute la page la prend. Tu préfères une seule couleur partout ? Les thèmes dans Settings le font toujours."],

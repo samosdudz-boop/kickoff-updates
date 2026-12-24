@@ -34,7 +34,7 @@ window.KT = (() => {
     'Friends': 'Amis', 'Add friends with a code and compare ranks. No account needed.': 'Ajoute tes potes avec un code et comparez vos ranks. Pas besoin de compte.',
     'Active swaps': 'Swaps actifs', 'Everything you changed, with a Restore button on each line.': 'Tout ce que tu as changé, avec un bouton Restore sur chaque ligne.',
     'Settings': 'Réglages', 'Look, sounds, overlay, and swaps that come back by themselves after a game update.': 'Le look, les sons, l’overlay, et les swaps qui reviennent tout seuls après une mise à jour du jeu.',
-    'Real screens of Kickoff 2.4. The players and matches in them are made up.': 'Vraies captures de Kickoff 2.4. Les joueurs et les matchs affichés sont inventés.',
+    'Real screens of Kickoff 3.0. The players and matches in them are made up.': 'Vraies captures de Kickoff 3.0. Les joueurs et les matchs affichés sont inventés.',
     // questions
     'Before you install': "Avant d'installer",
     'Can other players see my swapped items?': 'Les autres joueurs voient mes items changés ?',
@@ -45,8 +45,12 @@ window.KT = (() => {
     'No. Most do, but around 180 files are locked with a key nobody has published, and some pairs can make the game crash. Kickoff marks the risky ones before you apply them.': "Non. La plupart oui, mais environ 180 fichiers sont verrouillés avec une clé que personne n'a publiée, et certaines combinaisons peuvent faire planter le jeu. Kickoff signale celles à risque avant que tu les appliques.",
     'Why does Windows warn me about the file?': 'Pourquoi Windows me met en garde ?',
     'The app is not signed with a paid certificate, so Windows does not know it yet. Compare the SHA-256 below with your file if you want to be sure it is the right one.': "L'app n'est pas signée avec un certificat payant, donc Windows ne la connaît pas encore. Compare le SHA-256 plus bas avec celui de ton fichier pour être sûr que c'est le bon.",
+    'Something is broken, who do I ask?': 'Un truc ne marche pas, je demande à qui ?',
+    'Open Support in the app and write to the staff. You can add your Kickoff report in one click, and the answer shows up in the same place.': "Ouvre Support dans l'app et écris au staff. Tu peux joindre ton rapport Kickoff en un clic, et la réponse arrive au même endroit.",
+    'Create': 'Créer', 'Start from any boost, trail or explosion and make it yours: colours, particles, your own pictures.': "Pars de n'importe quel boost, traînée ou explosion et fais le tien : couleurs, particules, tes propres images.",
+    'Support': 'Support', 'Write to the staff without leaving the app, and read the answer right there.': "Écris au staff sans quitter l'app, et lis la réponse au même endroit.",
     'How do I go back?': 'Comment je reviens en arrière ?',
-    'Open Active and press Restore on one item, or Restore all. The backup goes back exactly as it was. You can also use the file check in Epic or Steam.': "Ouvre Active et appuie sur Restore pour un item, ou sur Restore all pour tout. L'original revient exactement comme avant. Tu peux aussi passer par la vérification des fichiers d'Epic ou de Steam.",
+    'Open My car, then Active, and press Restore on one item, or Restore all. The backup goes back exactly as it was. You can also use the file check in Epic or Steam.': "Ouvre My car, puis Active, et appuie sur Restore pour un item, ou sur Restore all pour tout. L'original revient exactement comme avant. Tu peux aussi passer par la vérification des fichiers d'Epic ou de Steam.",
     'Epic or Steam?': 'Epic ou Steam ?',
     'Kickoff looks for both and finds the game folder by itself. You can also choose the folder by hand.': 'Kickoff cherche les deux et trouve le dossier du jeu tout seul. Tu peux aussi choisir le dossier toi-même.',
     // download, footer
