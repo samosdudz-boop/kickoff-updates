@@ -1,5 +1,9 @@
 // Newest first. A version published in the app but not listed here is added on top from its own notes.
 window.CHANGELOG = [
+  { v: '2.8.0', d: '2026-12-24', img: 'support', en: 'Write to the staff', fr: 'Écris au staff', li: [
+    ['New Support page, under Settings: report a bug, ask a question or send an idea. The staff answers right there.', "Nouvelle page Support, dans Settings : signale un bug, pose une question ou envoie une idée. Le staff te répond au même endroit."],
+    ['Kickoff tells you when an answer is there.', "Kickoff te prévient quand tu as une réponse."],
+    ['You can add your Kickoff report to a ticket: your swaps and the last loads of the game, without your name or account.', "Tu peux ajouter ton rapport Kickoff à un ticket : tes swaps et les derniers chargements du jeu, sans ton nom ni ton compte."]] },
   { v: '2.7.1', from: '2.7.0', d: '2026-12-24', img: 'menu', en: 'A simpler menu', fr: 'Un menu plus simple', li: [
     ['The left menu is sorted: click My car, Matches or Settings and its pages unfold right below it.', "Le menu de gauche est rangé : clique sur My car, Matches ou Settings et ses pages se déplient juste en dessous."],
     ['Creations are checked by the staff before they go in the game. You get a message when yours is accepted.', "Les créations sont vérifiées par le staff avant d'aller dans le jeu. Tu reçois un message quand la tienne est acceptée."],
