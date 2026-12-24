@@ -1,7 +1,14 @@
 // Newest first. A version published in the app but not listed here is added on top from its own notes.
 window.CHANGELOG = [
+  { v: '3.0.0', d: '2026-12-24', img: 'flight', en: 'A whole new look', fr: 'Un tout nouveau look', li: [
+    ['The left menu is a flight path: a little jet flies to the page you open and leaves its smoke behind.', "Le menu de gauche est un plan de vol : un petit avion vole jusqu'à la page que tu ouvres et laisse sa fumée derrière lui."],
+    ['Every category has its own colour, and the whole page takes it. Prefer one colour everywhere? The themes in Settings still do that.', "Chaque catégorie a sa couleur, et toute la page la prend. Tu préfères une seule couleur partout ? Les thèmes dans Settings le font toujours."],
+    ['Support is now its own category, with a place for the Discord at the top.', "Support est maintenant une catégorie à part, avec une place pour le Discord tout en haut."],
+    ['Search an item, a page or an action from the bar at the top, on any page.', "Cherche un item, une page ou une action depuis la barre en haut, sur toutes les pages."],
+    ['New font, new shapes, new page changes, in the whole app.', "Nouvelle police, nouvelles formes, nouveaux changements de page, dans toute l'app."],
+    ["Tracker: in a party, your session no longer starts from the leader's MMR.", "Tracker : en groupe, ta session ne part plus du MMR du chef de groupe."]] },
   { v: '2.8.0', d: '2026-12-24', img: 'support', en: 'Write to the staff', fr: 'Écris au staff', li: [
-    ['New Support page, under Settings: report a bug, ask a question or send an idea. The staff answers right there.', "Nouvelle page Support, dans Settings : signale un bug, pose une question ou envoie une idée. Le staff te répond au même endroit."],
+    ['New Support page: report a bug, ask a question or send an idea. The staff answers right there.', "Nouvelle page Support : signale un bug, pose une question ou envoie une idée. Le staff te répond au même endroit."],
     ['Kickoff tells you when an answer is there.', "Kickoff te prévient quand tu as une réponse."],
     ['You can add your Kickoff report to a ticket: your swaps and the last loads of the game, without your name or account.', "Tu peux ajouter ton rapport Kickoff à un ticket : tes swaps et les derniers chargements du jeu, sans ton nom ni ton compte."]] },
   { v: '2.7.1', from: '2.7.0', d: '2026-12-24', img: 'menu', en: 'A simpler menu', fr: 'Un menu plus simple', li: [
@@ -30,12 +37,12 @@ window.CHANGELOG = [
     ['Your MMR is estimated right after a match, then confirmed a few minutes later.', 'Ton MMR est estimé juste après un match, puis confirmé quelques minutes plus tard.'],
     ['The Tracker shows every playlist at once.', 'Le Tracker montre tous tes modes de jeu en même temps.'],
     ['Clearer MMR chart in History.', "Courbe de MMR plus claire dans l'Historique."]] },
-  { v: '2.1.0', d: '2026-12-23', img: 'page-tracker', en: 'New Tracker', fr: 'Nouveau Tracker', li: [
+  { v: '2.1.0', d: '2026-12-23', img: 'old-tracker', en: 'New Tracker', fr: 'Nouveau Tracker', li: [
     ["Other players' MMR no longer goes missing in the lobby.", 'Le MMR des autres joueurs ne disparaît plus dans le lobby.'],
     ['Both teams side by side, and a full card for any player.', "Les deux équipes côte à côte, et une fiche complète pour n'importe quel joueur."],
     ['Look up a player by name without leaving the app.', "Cherche un joueur par son nom sans quitter l'app."],
     ['Settings are sorted into four tabs.', 'Les réglages sont rangés en quatre onglets.']] },
-  { v: '2.0.0', d: '2026-12-23', img: 'page-home', en: 'A new look', fr: 'Un nouveau look', li: [
+  { v: '2.0.0', d: '2026-12-23', img: 'old-home', en: 'A new look', fr: 'Un nouveau look', li: [
     ['Two jets cross the screen when the app opens.', "Deux avions traversent l'écran quand l'app s'ouvre."],
     ["New Home page: your rank, today's games, what is on your car, and a button to start the game.", 'Nouvelle page Accueil : ton rank, tes parties du jour, ce que tu as sur ta voiture, et un bouton pour lancer le jeu.'],
     ['Bigger colour picker that remembers your recent colours.', 'Un choix de couleur plus grand, qui garde tes dernières couleurs.']] },
