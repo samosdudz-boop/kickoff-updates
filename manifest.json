@@ -2,9 +2,9 @@
   "announcements": [],
   "blocked": [],
   "exe": {
-    "sha256": "432d88e34819c98c3ff284c1c5ab2482df73b25384327194e65a9fe1999b7a30",
-    "size": 7436800,
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-3.0.1.exe"
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-3.0.2.exe",
+    "sha256": "760a2f0c9546e52153036c635663d99cfb6500439369715a1e0907fad0e125f4",
+    "size": 7512064
   },
   "items": {
     "sha256": "47daeacbb7e63c47bf1db2ca772ee343abf7e837a5bbc0689ed1d8f9cf2ed6b0",
@@ -16,12 +16,12 @@
     "size": 85635,
     "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/keys-95fd8599.txt"
   },
-  "notes": "A simpler menu on the left: plain rows with the name next to the icon, round corners, no more hexagons.",
+  "notes": "Item pictures come in one go on the first launch, then show at once, even offline. Cars and wheels that only had a plain icon have their real picture. No more black square behind the flags.",
   "staffKeys": [
     {
       "key": "ae2d520ccf51fa65ea7b3f7f711012c9b45dc149a04096bcc714f68b2c3d578c",
       "who": "a6ec26"
     }
   ],
-  "version": "3.0.1"
+  "version": "3.0.2"
 }
