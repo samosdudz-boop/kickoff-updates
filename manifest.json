@@ -1,5 +1,12 @@
 {
-  "announcements": [],
+  "announcements": [
+    {
+      "date": "25/12/2026",
+      "id": "n1798198304",
+      "text": "GO JOIN DISCORD PLEASE .gg/Y5BfVZ4uy",
+      "title": "DISCORD"
+    }
+  ],
   "blocked": [],
   "discord": "https://discord.gg/zfZ3mjUNqv",
   "exe": {
