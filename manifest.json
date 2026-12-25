@@ -10,9 +10,9 @@
   "blocked": [],
   "discord": "https://discord.gg/zfZ3mjUNqv",
   "exe": {
-    "sha256": "11a52a1a46b4f8813797bc13598cdaf631f5f675e1801e25e7385d0566f53307",
-    "size": 7704576,
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-3.2.0.exe"
+    "sha256": "811ecced73f50f42d285c6b1787dd1091380b8e604bcb8700166683fb42e817a",
+    "size": 7721984,
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-3.3.0.exe"
   },
   "items": {
     "sha256": "47daeacbb7e63c47bf1db2ca772ee343abf7e837a5bbc0689ed1d8f9cf2ed6b0",
@@ -24,7 +24,7 @@
     "size": 85635,
     "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/keys-95fd8599.txt"
   },
-  "notes": "Spawned items have their real name in the game and take the place of an item you own and don't use: your Standard stays your Standard. Already spawned on it? Open Spawner, pick the item and press Get my Standard back.",
+  "notes": "Spawn an item, start Rocket League: the New item screen opens over the main menu, drawn by Kickoff and seen only by you. Items spawned on your Standard before 3.2.0 move by themselves to an item you own and don't use.",
   "staffKeys": [
     {
       "key": "ae2d520ccf51fa65ea7b3f7f711012c9b45dc149a04096bcc714f68b2c3d578c",
@@ -35,5 +35,5 @@
       "who": "7f5012"
     }
   ],
-  "version": "3.2.0"
+  "version": "3.3.0"
 }
