@@ -1,5 +1,10 @@
 // Newest first. A version published in the app but not listed here is added on top from its own notes.
 window.CHANGELOG = [
+  { v: '3.1.1', d: '2026-12-25', img: 'ranks', en: "Your teammates' ranks", fr: 'Le rang de tes mates', li: [
+    ["Hold Tab in a match: everybody's rank shows again, your teammates first.", "Maintiens Tab en match : le rang de tout le monde s'affiche à nouveau, tes mates en premier."],
+    ["Kickoff turns lobby ranks on in Rocket League by itself, and back on when a game update switches them off.", "Kickoff active les rangs du lobby tout seul dans Rocket League, et les réactive quand une mise à jour du jeu les coupe."],
+    ["If the game has to be restarted to show the ranks, Kickoff says so when you hold Tab.", "S'il faut relancer le jeu pour voir les rangs, Kickoff le dit quand tu maintiens Tab."],
+    ["Works with PlayStation controllers plugged in directly: Share or a click on the touchpad.", "Marche avec les manettes PlayStation branchées directement : Share ou un clic sur le pavé tactile."]] },
   { v: '3.1.0', d: '2026-12-24', img: 'spawner', en: 'Spawn any item', fr: "Fais apparaître n'importe quel item", li: [
     ['New Spawner page: pick any item and it shows up in your Rocket League inventory. Only you can see it.', "Nouvelle page Spawner : choisis n'importe quel item et il apparaît dans ton inventaire Rocket League. Toi seul le vois."],
     ['It takes the place of an item everyone has, like the Standard boost, or of one you own. Equip that one in the game to use it: the name stays the same.', "Il prend la place d'un item que tout le monde a, comme le boost Standard, ou d'un item à toi. Équipe celui-là dans le jeu pour l'utiliser : le nom ne change pas."],
