@@ -10,9 +10,9 @@
   "blocked": [],
   "discord": "https://discord.gg/zfZ3mjUNqv",
   "exe": {
-    "sha256": "f3739998171f537359332249b434d53faf37eb2e2dc0c71718f5e1c540335d39",
-    "size": 7718400,
-    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-3.3.1.exe"
+    "sha256": "9ae717626e1069b0bd900e114e48226ec98c924ad851011f7cb2610bfe6d5c49",
+    "size": 7717376,
+    "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/Kickoff-3.3.2.exe"
   },
   "items": {
     "sha256": "47daeacbb7e63c47bf1db2ca772ee343abf7e837a5bbc0689ed1d8f9cf2ed6b0",
@@ -24,7 +24,7 @@
     "size": 85635,
     "url": "https://raw.githubusercontent.com/samosdudz-boop/kickoff-updates/main/keys-95fd8599.txt"
   },
-  "notes": "The New item screen plays only in Rocket League now, at the main menu. Items you spawned before get it too. In exclusive fullscreen nothing can show over the game: use Borderless.",
+  "notes": "Ranks of your mates and opponents show in a few seconds. If the rank site refuses or doesn't answer, Kickoff says it and tries again.",
   "staffKeys": [
     {
       "key": "ae2d520ccf51fa65ea7b3f7f711012c9b45dc149a04096bcc714f68b2c3d578c",
@@ -35,5 +35,5 @@
       "who": "7f5012"
     }
   ],
-  "version": "3.3.1"
+  "version": "3.3.2"
 }
